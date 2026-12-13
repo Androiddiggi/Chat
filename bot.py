@@ -30,10 +30,10 @@ try:
 except ImportError:
     psycopg = None
 
-TOKEN = os.getenv("BOT_TOKEN", "7705314975:AAFp3WHFmkrMExAVD8_OhsqmbkaAJP_5-Bc")
-ADMIN_ID = int(os.getenv("ADMIN_ID", "759978565"))
-GROQ_API_KEY = os.getenv("GROQ_API_KEY", "").strip()
-GROQ_MODEL = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
+TOKEN = "7705314975:AAEnijbNvqRETs9lePhB7lE-l641Z7lWZmc"  # Убедитесь, что токен живой (или возьмите новый из @BotFather)
+ADMIN_ID = 759978565
+GROQ_API_KEY = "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"  # Ключ Groq в кавычках напрямую!
+GROQ_MODEL = "llama-3.3-70b-versatile"
 DATABASE_URL = os.getenv("DATABASE_URL", "").strip()
 USE_PG = bool(DATABASE_URL)
 
