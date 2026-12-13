@@ -44,7 +44,7 @@ bot = Bot(token=TOKEN)
 dp = Dispatcher()
 
 # --- ТАРИФЫ И КОНСТАНТЫ ---
-STARS_PRICES = {"7days": 1, "1month": 120, "6months": 300, "1year": 600}
+STARS_PRICES = {"7days": 50, "1month": 120, "6months": 300, "1year": 600}
 UNBAN_PRICE = 20
 RECONNECT_PRICE = 15
 AFTER_MSG_PRICE = 5
